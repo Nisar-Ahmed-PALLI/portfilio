@@ -1,0 +1,279 @@
+body{
+     background-color: #B2DCE2;
+}
+
+h1{
+     color: crimson;
+}
+
+/* image */
+
+img{
+     width: 250px;
+     height: 250px;
+     border-radius: 50%;
+}
+
+/* HEADING */
+#head{   
+font-family: "Noto Serif", serif;
+margin-top: 40px;
+margin-bottom: 0px;
+background-color: black;
+color: crimson;
+}
+
+
+/* contact */
+.contact{
+     border: 1px solid black;
+     background-color: #B0D19A;
+     width: 620px;
+     height: 180px;
+     padding: 20px 20px;
+     box-shadow: 0 0 20px cyan;
+     animation: glow 2s infinite alternate;
+}
+
+.contact i{
+     opacity: 0;
+     
+}
+
+.contact:hover{
+     cursor: pointer;
+     color:green;
+     font-family: "Noto Serif", serif;
+
+}
+
+.contact:hover i {
+     opacity: 1;
+     color: magenta;
+     font-size: 1.4rem;
+}
+
+.contact h3{
+     margin-left: 10px;
+     
+}
+
+
+/* objective */
+.objective{
+     border: 1px solid black;
+     font-family: "Noto Serif", serif;
+     padding: 20px;
+     background-color: #EF8182;
+}
+
+
+/* information */
+.info{
+     border: 1px solid;
+     padding: 20px;
+     background-color: #F4A3F3;
+}
+
+.info:hover{
+     cursor: pointer;
+     font-family: "Noto Serif", serif;
+     font-size: 1rem;
+     color:maroon;
+
+}
+.info i{
+     opacity: 0;
+}
+.info:hover i{
+     opacity: 1;
+     cursor:pointer;
+     font-size: 1.4rem;
+     color: red;     
+}
+
+table,th,td{
+     border: 1.5px solid yellow;
+    padding: 20px 80px 20px 80px;
+     height: 50px;
+     color: indigo;
+}
+
+.cont{
+     display: flex;
+     justify-content: center;
+     font-family: "Noto Serif", serif;
+     text-align: center;
+     padding: 20px;
+}
+
+.prof{
+     border: 1px solid;
+     padding: 20px;
+     font-family: "Noto Serif", serif;
+}
+
+.grad{
+     color: red;
+}
+
+
+
+/* experience */
+.exp{
+     border: 1px solid;
+     padding: 20px;
+     background-color: #013e37;
+     color: #FFEFB3;
+     opacity: 0.8;
+}
+
+.exp:hover{
+     opacity: 1;
+     cursor: pointer;
+     font-family: "Noto Serif", serif;
+}
+
+.exp i{
+     opacity: 0;
+     
+}
+
+.exp:hover i{
+    opacity: 1;
+    color:#FFEFB3;
+}
+
+
+/* language */
+.language{ 
+     border: 1px solid;
+     padding-left: 20px;
+     background-color: #4281AA;
+     color: #FFEDA3;
+     opacity: 0.8;
+} 
+
+.language:hover{
+     opacity: 1;
+     font-family: "Noto Serif", serif;
+
+
+}
+
+.digree{
+     margin-right: 80px;
+}
+
+
+.acadmic{
+     display: flex;
+     justify-content: space-evenly;
+}
+
+.skill{
+     display: flex;
+     justify-content: space-evenly;
+}
+
+
+@keyframes glow {
+      from {
+        box-shadow: 0 0 20px cyan;
+      }
+      to {
+        box-shadow: 0 0 40px magenta;
+      }
+    }
+
+    /* Tablet */
+@media(max-width:900px){
+
+  .acadmic{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .skill{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .contact{
+    width:90%;
+    height:auto;
+  }
+
+  table,th,td{
+    padding:15px 30px;
+  }
+
+}
+
+
+/* Mobile */
+@media(max-width:600px){
+
+  img{
+    width:180px;
+    height:180px;
+  }
+
+  h1{
+    font-size:1.8rem;
+    text-align:center;
+  }
+
+  #head{
+    font-size:1.5rem;
+    text-align:center;
+    padding:10px;
+  }
+
+  .contact{
+    width:90%;
+    height:auto;
+    padding:15px;
+  }
+
+  .cont{
+    flex-direction:column;
+    align-items:center;
+    height: 300px;
+  }
+
+  .acadmic{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .skill{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  table{
+    width:100%;
+    overflow-x:auto;
+    display:block;
+    height: 300px;
+  }
+
+  table,th,td{
+    padding:10px;
+    font-size:0.9rem;
+  }
+
+  .objective,
+  .info,
+  .prof,
+  .exp,
+  .language{
+    padding:15px;
+  }
+
+  .digree{
+    margin-right:0;
+  }
+
+}

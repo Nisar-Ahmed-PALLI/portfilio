@@ -1,0 +1,147 @@
+body{
+     text-align: center;
+     background-color: black;
+     }
+
+.cont{
+     display: flex;     
+     justify-content: center;
+     margin-top:100px;
+     padding:20px;
+}
+
+h1{
+     font-family: "Rubik", sans-serif;
+     background-color: black;
+     box-shadow: 10px 5px 10px 5px crimson;
+     color: yellow;
+}
+
+.call{
+     border: 1px solid rgb(217, 69, 69);
+     color: green;
+     opacity: 0.9;
+     width:90%;
+     max-width:500px;
+     min-height:160px;
+     padding:20px;
+     animation: glow 2s  infinite alternate ;  
+}
+
+.call:hover{
+     opacity: 1;
+}
+.social{
+     border: 1px solid yellow;
+     width: 90%;
+     max-width: 400px;
+     text-align: center;
+     margin:80px auto 0 auto;
+     padding: 20px;
+     animation: flow 2s  infinite alternate ;  
+}
+
+.social i{
+     opacity: 0.5;     
+}
+
+.social i:hover{
+     opacity: 1;
+     color: red;
+     font-style: italic;
+}
+
+
+.social h3 {
+     color: yellow;
+     opacity: 0.8;
+}
+.social h3:hover{
+     cursor: pointer;
+     font-family: "Rubik", sans-serif;
+     font-size: 1.1rem;
+     color: tomato;
+     opacity: 1;
+}
+
+.call h2 i{
+     opacity: 0;
+}
+
+.call h2:hover i{
+     opacity: 1;
+     color: red;
+}
+
+h2:hover{
+     cursor: pointer;
+     font-size: 1.4rem;
+     font-family: "Rubik", sans-serif;
+}
+
+     @keyframes glow {
+     from{
+         box-shadow:0 0 20px cyan;
+         transform:scale(1);
+   }
+
+   to{
+      box-shadow:0 0 40px magenta;
+      transform:scale(1.02);
+   }
+
+}
+     
+    @keyframes flow {
+      from {
+        box-shadow: 0 0 20px cyan;   
+      }
+      to {
+        box-shadow: 0 0 40px magenta;
+     }
+    }
+
+    /* Tablet */
+@media(max-width:900px){
+
+   .call{
+      width:70%;
+   }
+   .social{
+      width:60%;
+   }
+}
+
+
+/* Mobile */
+@media(max-width:600px){
+
+   h1{
+      font-size:1.5rem;
+      padding:10px;
+   }
+
+   .cont{
+      margin-top:60px;
+      padding:10px;
+   }
+
+   .call{
+      width:95%;
+      font-size:0.9rem;
+   }
+
+   .social{
+      width:95%;
+      margin-top:50px;
+   }
+
+       h2:hover{
+       font-size:1.1rem;
+   }
+
+   .social h3:hover{
+      font-size:1rem;
+   }
+
+}

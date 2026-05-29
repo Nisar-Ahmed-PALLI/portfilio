@@ -1,0 +1,276 @@
+body{
+     background-color:black
+}
+
+.container{
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.card{
+  background: black;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  transition: 0.5s;
+  width: 25%;
+  text-align: center;
+  box-shadow: 0 0 20px cyan;
+  animation: glow 2s infinite alternate;
+
+}
+
+.card:hover{
+  transform: translateY(-5px);
+}
+
+h2{
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+.progress-bar{
+  width: 100%;
+  background: #ddd;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.progress{
+  height: 25px;
+  line-height: 25px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+.html{
+  width: 97%;
+  background: #e34c26;
+}
+
+.css{
+  width: 75%;
+  background: #0acd79;
+  
+}
+
+.js{
+  width: 90%;
+  background: #f0db4f;
+  color: white;
+}
+
+.java{
+  width: 90%;
+  background: red;
+  color: white;
+}
+
+.javascript{
+  width: 90%;
+  background: rgb(80, 80, 219);
+  color: white;
+  
+}
+
+.progress{
+  animation: fill 2s ease-in-out;
+}
+
+@keyframes fill{
+  from{
+    width: 0;
+  }
+}
+
+
+h3{
+     border: 1px solid orangered;
+     color: #f0db4f;
+     opacity: 0.8;
+     margin-bottom: 20px;
+     height: 40px;
+     width: 100%;
+}
+
+h3:hover {
+     box-shadow:2px 7px 6px  crimson ;
+     font-size: 1.3rem;
+     color: #38bdf8;
+     border-top: 2px solid yellow;
+     opacity: 1;
+     cursor: pointer;
+     font-family: "Rubik", sans-serif;
+}
+
+h3 i{
+     opacity: 0;
+}
+
+h3:hover i {
+     opacity: 1;
+     color: #38bdf8;
+}
+
+#heading{
+  color: magenta;
+}
+
+#heading2{
+  color: magenta;
+}
+
+
+h1{
+     color: crimson;
+     text-align: center;
+}
+
+.mg{
+     color: green;
+}
+
+.lang{
+     margin-bottom: 40px;
+     padding: 10px;
+     text-align: center;
+}
+
+.bf{
+     display: flex;
+     width: 100%;
+     justify-content: space-evenly;
+}
+
+.both{
+     width: 35%;
+     border: 1px solid orange;
+     border-radius: 10px;
+     text-align: center;
+     margin-top: 50px;
+}
+
+.back{
+     border: 1px solid orangered;
+     padding: 20px;
+     box-shadow: 0 0 20px cyan;
+     animation: glow 2s infinite alternate;
+}
+
+.front{
+     padding: 20px;
+     display: flex;
+     justify-content:space-between;
+     flex-wrap:wrap;
+     text-align: center;
+     box-shadow: 0 0 20px cyan;
+     animation: glow 2s infinite alternate;  
+}
+
+.back i{
+     padding: 10px;
+     color: red;
+}
+
+.sor i{
+     padding:10px ;
+     color: red;
+}
+
+.sor{
+     width: 50%;
+     margin: auto;
+     margin-top: 100px;
+     border: 2px solid yellow;
+     text-align: center;
+     padding: 15px;
+}
+
+.vs{
+     color: blue;
+     font-size: 1.2rem;
+     
+}
+
+
+/* card */
+
+
+@keyframes glow {
+      from {
+        box-shadow: 0 0 20px cyan;
+      }
+      to {
+        box-shadow: 0 0 40px magenta;
+      }
+    }
+
+    /* Tablet */
+@media(max-width:900px){
+
+  .card{
+    width:40%;
+  }
+
+  .both{
+    width:45%;
+  }
+
+  .sor{
+    width:70%;
+  }
+
+}
+
+
+/* Mobile */
+@media(max-width:600px){
+
+  .container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .card{
+    width:85%;
+  }
+
+  .bf{
+    flex-direction:column;
+    align-items:center;
+    gap:30px;
+  }
+
+  .both{
+    width:90%;
+  }
+
+  .sor{
+    width:90%;
+  }
+
+  h1{
+    font-size:1.8rem;
+  }
+
+  h2{
+    font-size:1.3rem;
+  }
+
+  h3{
+    font-size:1rem;
+    height:auto;
+    padding:5px;
+  }
+
+  .progress{
+    height:20px;
+    line-height:20px;
+    font-size:0.9rem;
+  }
+
+}

@@ -1,0 +1,151 @@
+<!-- @format -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Portfolio</title>
+
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <h2>MyPortfolio</h2>
+
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Nisar-Ahmed</span></h1>
+        <h3 id="typing"></h3>
+
+        <p>
+          I create beautiful websites with HTML, CSS and JavaScript. Modern UI,
+          animations, responsive design and creative ideas.
+        </p>
+
+        <!-- 4 FEATURE BUTTONS -->
+        <div class="buttons">
+          <a href="root/project.html" class="btn">Projects</a>
+          <a href="root/resume.html" class="btn">Resume</a>
+          <a href="root/skills.html" class="btn">Skills</a>
+          <a href="root/cont.html" class="btn">Contact</a>
+        </div>
+      </div>
+
+      <!-- PROFILE IMAGE -->
+      <div class="hero-image">
+        <img src="nisar.jpeg" alt="Profile" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-user"></i>
+          <h3>Who I Am</h3>
+          <p>Passionate frontend developer creating interactive websites.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Experience</h3>
+          <p>Expert in HTML, CSS, JavaScript and responsive web design.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h3>Creative Ideas</h3>
+          <p>Modern layouts, animations and user-friendly interfaces.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2 class="section-title">Services</h2>
+
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Web Development</h3>
+          <p>Responsive and fast modern websites.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-paintbrush"></i>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful user interfaces and smooth experiences.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h3>Mobile Friendly</h3>
+          <p>Perfect design for all devices and screens.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skill">
+        <p>HTML</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 95%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>CSS</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 90%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 85%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required />
+
+        <input type="email" placeholder="Your Email" required />
+
+        <textarea rows="6" placeholder="Your Message"></textarea>
+
+        <button class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>© 2026 My Portfolio | Designed with HTML CSS JavaScript</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
