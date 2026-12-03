@@ -1,63 +1,71 @@
-<!-- @format -->
-
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>contact</title>
-    <link rel="stylesheet" href="cont.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer" />
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nisar Ahmed - Contact Me</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cont.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
-      rel="stylesheet" />
-  </head>
-  <body>
-    <h1>Contact Me Through</h1>
-    <div class="cont">
-      <div class="call">
-        <h2>
-          <i class="fa-regular fa-hand-point-right"></i> Call & Whatsapp :
-          03457173774
-        </h2>
-        <h2>
-          <i class="fa-regular fa-hand-point-right"></i>Email :
-          nisarpalli96@gmail.com
-        </h2>
-      </div>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <span class="badge"><i class="fa-solid fa-circle"></i> LET'S TALK</span>
+    <h1>Contact <span>Me</span></h1>
+    <p>Koi project hai? Job hai? Ya bas baat karni hai? <b>Direct mujh se contact karo</b> - me jaldi reply karta hon.</p>
+  </div>
+
+  <!-- DIRECT -->
+  <div class="two">
+    <div class="dcard">
+      <div class="icon"><i class="fa-solid fa-phone"></i></div>
+      <small>CALL & WHATSAPP</small>
+      <b>0345 7173774</b>
+      <a href="https://wa.me/923457173774" target="_blank"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+      <a href="tel:+923457173774" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.2);margin-top:8px"><i class="fa-solid fa-phone"></i> Call Now</a>
     </div>
-
-    <!-- <h1 id="h1">Social-Media Site</h1> -->
-    <div class="social">
-      <ul>
-        <li>
-          <h3>
-            <i class="fa-brands fa-square-facebook"></i> &nbsp; Nisar Ahmed
-          </h3>
-        </li>
-        <li>
-          <h3><i class="fa-brands fa-instagram"></i> &nbsp; gudu_bhuya</h3>
-        </li>
-        <li>
-          <h3><i class="fa-brands fa-tiktok"></i> &nbsp; Heart-Heacker230</h3>
-        </li>
-        <li>
-          <h3><i class="fa-brands fa-linkedin"></i> &nbsp; Nisar Ahmed</h3>
-        </li>
-        <li>
-          <h3><i class="fa-brands fa-snapchat"></i> &nbsp; Nisar_Ahmed129</h3>
-        </li>
-      </ul>
+    <div class="dcard">
+      <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+      <small>EMAIL ME</small>
+      <b>nisarpalli96@gmail.com</b>
+      <a href="mailto:nisarpalli96@gmail.com"><i class="fa-solid fa-paper-plane"></i> Send Email</a>
+      <a href="mailto:nisarpalli96@gmail.com" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.2);margin-top:8px"><i class="fa-solid fa-copy"></i> Copy Email</a>
     </div>
+  </div>
 
-    <script src="cont.js"></script>
-  </body>
+  <!-- SOCIAL -->
+  <div class="sec-title"><i class="fa-solid fa-share-nodes"></i><h2>Social Media</h2><span></span></div>
+  <div class="grid">
+    <a class="scard tt" href="https://www.tiktok.com/@heartheacker230?is_from_webapp=1&sender_device=pc" target="_blank"><span class="sicon"><i class="fa-brands fa-tiktok"></i></span><div><b>Heart-Heacker230</b><small>TikTok</small></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a class="scard li" href="https://www.linkedin.com/in/nisar-ahmed-b1244a3a3?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><span class="sicon"><i class="fa-brands fa-linkedin-in"></i></span><div><b>Nisar Ahmed</b><small>LinkedIn</small></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a class="scard sc" href="https://snapchat.com/add/Nisar_Ahmed129" target="_blank"><span class="sicon"><i class="fa-brands fa-snapchat"></i></span><div><b>Nisar_Ahmed129</b><small>Snapchat</small></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </div>
+
+  <!-- MESSAGE FORM -->
+  <div class="form-box">
+    <h3>Send Me a Message</h3>
+    <p>Form bharo, ye direct WhatsApp par khul jayega.</p>
+    <input id="name" type="text" placeholder="Your Name">
+    <input id="msg" type="text" placeholder="Your Message - e.g. Mujhe website banwani hai">
+    <button onclick="sendWA()">Send on WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+  </div>
+
+  <div class="footer">
+    <b>NISAR AHMED</b> • Full Stack Developer<br>
+    Hyderabad, Pakistan • Available For Work
+  </div>
+
+</div>
+<script>
+function sendWA(){
+  var n=document.getElementById('name').value||'Hi';
+  var m=document.getElementById('msg').value||'Mujhe aap se baat karni hai';
+  var text='Hi Nisar! Main '+n+' hon. '+m;
+  window.open('https://wa.me/923457173774?text='+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
 </html>
